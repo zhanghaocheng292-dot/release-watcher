@@ -15,8 +15,8 @@
 5. 由 Actions 机器人自动提交推送
 
 <!-- LATEST_REPORT_START -->
-**最新报告**：[reports/2026-12-09.md](reports/2026-12-09.md)  
-本次：ollama/ollama v0.40.13, ollama/ollama v0.40.14, ollama/ollama v0.40.15, ollama/ollama v0.40.16, ollama/ollama v0.40.17, ollama/ollama v0.40.18, ollama/ollama v0.40.19, ollama/ollama v0.40.20, ollama/ollama v0.40.21, ollama/ollama v0.40.22-rc1, microsoft/vscode 1.149.1, microsoft/vscode 1.150.0
+**最新报告**：[reports/2026-12-12.md](reports/2026-12-12.md)  
+本次：ollama/ollama v0.40.13, ollama/ollama v0.40.14, ollama/ollama v0.40.15, ollama/ollama v0.40.16, ollama/ollama v0.40.17, ollama/ollama v0.40.18, ollama/ollama v0.40.19, ollama/ollama v0.40.20, ollama/ollama v0.40.21, ollama/ollama v0.40.22
 <!-- LATEST_REPORT_END -->
 
 ---
