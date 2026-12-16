@@ -16,7 +16,7 @@
 
 <!-- LATEST_REPORT_START -->
 **最新报告**：[reports/2026-12-16.md](reports/2026-12-16.md)  
-本次：ollama/ollama v0.40.23-rc0, openai/openai-python v3.69.0, openai/openai-python v3.69.1, microsoft/vscode 1.151.0
+本次：ollama/ollama v0.40.14, ollama/ollama v0.40.15, ollama/ollama v0.40.16, ollama/ollama v0.40.17, ollama/ollama v0.40.18, ollama/ollama v0.40.19, ollama/ollama v0.40.20, ollama/ollama v0.40.21, ollama/ollama v0.40.22, ollama/ollama v0.40.23-rc2, openai/openai-python v3.70.0, openai/openai-python v3.71.0
 <!-- LATEST_REPORT_END -->
 
 ---
