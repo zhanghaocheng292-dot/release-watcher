@@ -15,8 +15,8 @@
 5. 由 Actions 机器人自动提交推送
 
 <!-- LATEST_REPORT_START -->
-**最新报告**：[reports/2026-12-19.md](reports/2026-12-19.md)  
-本次：openai/openai-python v3.74.0, openai/openai-python v3.74.1
+**最新报告**：[reports/2026-12-20.md](reports/2026-12-20.md)  
+本次：ollama/ollama v0.40.25, microsoft/vscode 1.151.1
 <!-- LATEST_REPORT_END -->
 
 ---
