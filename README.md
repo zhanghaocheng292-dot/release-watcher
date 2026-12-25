@@ -15,8 +15,8 @@
 5. 由 Actions 机器人自动提交推送
 
 <!-- LATEST_REPORT_START -->
-**最新报告**：[reports/2026-12-24.md](reports/2026-12-24.md)  
-本次：ollama/ollama v0.40.26-rc1
+**最新报告**：[reports/2026-12-25.md](reports/2026-12-25.md)  
+本次：ollama/ollama v0.40.17, ollama/ollama v0.40.18, ollama/ollama v0.40.19, ollama/ollama v0.40.20, ollama/ollama v0.40.21, ollama/ollama v0.40.22, ollama/ollama v0.40.23, ollama/ollama v0.40.24, ollama/ollama v0.40.25, ollama/ollama v0.40.26
 <!-- LATEST_REPORT_END -->
 
 ---
