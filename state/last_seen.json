@@ -3,18 +3,18 @@
     "tag": "v0.40.26",
     "published_at": "2026-12-24T04:43:37Z",
     "html_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
-    "checked_at": "2026-12-25T07:24:34Z"
+    "checked_at": "2026-12-26T06:58:57Z"
   },
   "openai/openai-python": {
     "tag": "v3.76.1",
     "published_at": "2026-12-23T03:12:19Z",
     "html_url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
-    "checked_at": "2026-12-25T07:24:34Z"
+    "checked_at": "2026-12-26T06:58:57Z"
   },
   "microsoft/vscode": {
     "tag": "1.151.1",
     "published_at": "2026-12-19T06:35:07Z",
     "html_url": "https://github.com/microsoft/vscode/releases/tag/1.151.1",
-    "checked_at": "2026-12-25T07:24:35Z"
+    "checked_at": "2026-12-26T06:58:57Z"
   }
 }
